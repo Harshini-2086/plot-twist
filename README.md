@@ -1,6 +1,19 @@
 # Plot Twist
 
-A solo detective mystery with a Next.js JavaScript frontend and FastAPI rule engine. The local demo works without an account. Production mode uses Supabase Auth and Postgres after configuration.
+A solo detective mystery that you play in the browser. Search for clues, question suspects and work out who took the missing trophy. This is a passion project I built to combine storytelling with full-stack development.
+
+## Features
+
+- An original mystery with its own suspects, clues and a twist.
+- Game rules run on the server, so clues and the answer aren't sent to the browser until the player unlocks them.
+- Demo mode runs locally without an account.
+- Optional production mode uses Supabase sign-in and PostgreSQL.
+
+## Tech stack
+
+Next.js, React, Python, FastAPI, Supabase (PostgreSQL)
+
+> **Spoiler warning:** [CASE.md](CASE.md) and the backend source contain the full solution. Play first!
 
 ## Local demo
 
@@ -40,5 +53,3 @@ cd ..\frontend
 npm.cmd run lint
 npm.cmd run build
 ```
-
-See [CASE.md](CASE.md) for the authored solution and clue logic. Do not ship that file to players.
